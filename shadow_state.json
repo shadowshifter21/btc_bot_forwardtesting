@@ -12,10 +12,10 @@
   "last_ath": 1342.8303152620329,
   "prediction_history": [],
   "model_trained_date": null,
-  "daily_loop_last_run": "2026-11-28",
-  "last_daily_check_date": "2026-11-28",
-  "last_daily_price": 59897.0,
-  "last_daily_prediction": 0.02185947743269153,
+  "daily_loop_last_run": "2026-11-29",
+  "last_daily_check_date": "2026-11-29",
+  "last_daily_price": 59333.0,
+  "last_daily_prediction": 0.008107318622149588,
   "last_daily_threshold": 0.013,
   "telegram_last_update_id": 615890882
 }
