@@ -1214,5 +1214,21 @@
     "fee_exit": 0.5526,
     "net_pnl": -14.6815,
     "wallet": 1228.0006
+  },
+  {
+    "event": "long_entry",
+    "datetime_utc": "2026-12-01T00:06:17.919216+00:00",
+    "entry_date": "2026-11-30",
+    "price": 59587.0,
+    "prediction": 0.019681,
+    "threshold": 0.013,
+    "sl_magnitude": 0.00984,
+    "sl_price": 59000.65,
+    "tp_price": 60759.71,
+    "horizon_exit_date": "2026-12-08",
+    "position_usdc": 1228.0006,
+    "quantity_btc": 0.02059926,
+    "fee_entry": 0.5526,
+    "wallet_after": 0.0
   }
 ]
