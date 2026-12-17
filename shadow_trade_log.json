@@ -1390,5 +1390,21 @@
     "quantity_btc": 0.03078852,
     "fee_entry": 0.6102,
     "wallet_after": 0.0
+  },
+  {
+    "event": "long_exit",
+    "datetime_utc": "2026-12-17T01:41:08.274665+00:00",
+    "exit_reason": "target_reached",
+    "entry_price": 44026.0,
+    "exit_price": 45158.0,
+    "entry_date": "2026-12-16",
+    "entry_datetime": "2026-12-17T00:06:18.468251+00:00",
+    "days_held": 0.066,
+    "current_return_pct": 2.571,
+    "pnl_gross": 34.8526,
+    "fee_entry": 0.6102,
+    "fee_exit": 0.6257,
+    "net_pnl": 33.6167,
+    "wallet": 1390.3328
   }
 ]
