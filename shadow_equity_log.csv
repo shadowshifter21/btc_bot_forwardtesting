@@ -48,3 +48,4 @@ datetime_utc,event,btc_price,net_pnl,wallet,hodl_value,bot_pct,hodl_pct,drawdown
 2026-12-22 20:51:10,trade_closed,46795.0,52.454,1419.0791,1039.3346,41.908,3.933,0.0,target_reached
 2026-12-23 00:26:08,trade_closed,47656.0,-11.7853,1407.9324,992.1925,40.793,-0.781,-0.785,stop_loss
 2026-12-24 00:06:23,trade_closed,47105.0,63.7489,1472.3149,1046.2198,47.231,4.622,0.0,target_reached
+2026-12-29 08:11:21,trade_closed,48350.0,-18.9437,1454.0337,986.5535,45.403,-1.345,-1.242,stop_loss
